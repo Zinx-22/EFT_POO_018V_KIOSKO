@@ -1,0 +1,4 @@
+/* Hoja de estilos de la aplicacion (RF7): solo cambia la letra, sin colores */
+.root {
+    -fx-font-size: 13px;
+}

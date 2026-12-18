@@ -1,0 +1,17 @@
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\App.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\conexion\ConexionBD.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\controller\MainController.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\controller\ProductoFormController.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\dao\PersistenciaException.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\dao\ProductoDAO.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\dao\ProductoJdbcDAO.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\dao\ProveedorDAO.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\dao\ProveedorJdbcDAO.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\Launcher.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\model\Bebida.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\model\Golosina.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\model\Lacteo.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\model\Producto.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\model\Proveedor.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\model\Vencible.java
+C:\Users\Nacho\Desktop\KioskoElParadero\src\main\java\cl\duoc\kiosko\repository\KioskoRepository.java
